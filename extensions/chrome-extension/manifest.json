@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "ZenGRC Toolkit (placeholder)",
+  "version": "0.0.1",
+  "description": "Placeholder scaffold for future in-browser ZenGRC automation. Not yet functional — see README.md.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [],
+  "host_permissions": [
+    "https://*.zengrc.com/*"
+  ]
+}

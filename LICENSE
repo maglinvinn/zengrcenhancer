@@ -1,0 +1,12 @@
+Proprietary — All Rights Reserved
+
+This repository is internal tooling built against a specific organization's licensed
+ZenGRC SaaS instance. It defaults to "all rights reserved" / internal-use-only because
+that's the safer default for this kind of project, not because a decision was made to
+keep it closed.
+
+If this project should instead be released under an open-source license (e.g. MIT,
+Apache-2.0), replace this file's contents accordingly and update the `license` field in
+pyproject.toml.
+
+Copyright (c) 2026. All rights reserved.
